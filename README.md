@@ -24,6 +24,15 @@ Online my persona is a **wolf 🐺** — that is the nickname and the face I use
 is loyal, it runs with a pack, and it shows up when its friends need it, which is the vibe I try
 to keep. So if you see a wolf next to my name, that's me saying hi.
 
+### Why a wolf? 🐺
+
+1. **Wolves just look awesome.** They are fast, sharp, and a little mysterious — exactly the
+   energy I want next to my name.
+2. **My Minecraft skin is a wolf.** My persona and my character are the same thing, so every
+   world I join, I show up as a wolf.
+3. **The wolf is my favorite animal.** Not a phase, not a random pick — it has been my favorite
+   for as long as I can remember.
+
 Outside of Minecraft I stream a bit, hang out with friends on Discord, and keep up with the
 communities I follow. I'm not a professional player and I'm not trying to be one — I just like
 sharing the good moments, the funny failures, and the builds I'm proud of. If you also like
