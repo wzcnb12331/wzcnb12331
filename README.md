@@ -36,8 +36,8 @@ to keep. So if you see a wolf next to my name, that's me saying hi.
    wearing glasses, an explorer who is half wolf, half wanderer — a pretty accurate picture of me.
 5. **So I can howl in voice chat.** Sometimes, in the middle of a conversation, a wolf howl just
    happens. It makes people laugh, breaks the ice, and honestly it is just fun.
-6. **My colors are gray and purple.** Gray because some wolves are exactly that color, and
-   purple because it looks great next to a gray wolf. 🐺💜
+6. **My favorite color is gray.** Some wolves are exactly that color, so gray just fits the
+   persona. 🐺
 
 In Minecraft you will find me as **zhaoxiz** — if you see that name in a server, come say hi.
 
@@ -58,7 +58,7 @@ blocky worlds and long conversations about redstone, we will probably get along.
 | 🐺 **Online persona** | Wolf 🐺 |
 | 🎮 **Favorite game** | [Minecraft](https://www.minecraft.net) |
 | ⛏️ **Favorite mode** | Survival, with creative builds on the side |
-| 🎨 **Favorite colors** | Gray and purple — some wolves are gray, after all 🐺 |
+| 🎨 **Favorite color** | Gray — some wolves are gray, after all 🐺 |
 | 💬 **Best way to reach me** | Discord — `wang_zicheng` or email — [nn9088763@gmail.com](mailto:nn9088763@gmail.com) |
 | 🕹️ **Also on** | Steam, Twitter/X, Twitch, Bluesky |
 
@@ -122,7 +122,7 @@ who play the same games. If you want to build something together, that is an eas
 - I'm always open to new friends, teammates, and building partners.
 - My builds start with a plan and end somewhere completely different.
 - Online I'm a wolf 🐺 — and my clock is always UTC+8.
-- My favorite colors are **gray** (some wolves are that color) and **purple**.
+- My favorite color is **gray** — some wolves are that color.
 - Best way to reach me: Discord — **wang_zicheng**, or email — **nn9088763@gmail.com**
 
 ---
