@@ -36,6 +36,8 @@ to keep. So if you see a wolf next to my name, that's me saying hi.
    wearing glasses, an explorer who is half wolf, half wanderer — a pretty accurate picture of me.
 5. **So I can howl in voice chat.** Sometimes, in the middle of a conversation, a wolf howl just
    happens. It makes people laugh, breaks the ice, and honestly it is just fun.
+6. **My colors are gray and purple.** Gray because some wolves are exactly that color, and
+   purple because it looks great next to a gray wolf. 🐺💜
 
 In Minecraft you will find me as **zhaoxiz** — if you see that name in a server, come say hi.
 
