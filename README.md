@@ -45,6 +45,53 @@ blocky worlds and long conversations about redstone, we will probably get along.
 - **It is a sandbox, not a checklist.** I play for the freedom, not for the achievements.
 - **Building is the point.** A nice base is worth more to me than a full inventory of diamonds.
 - **Survival keeps it honest.** You appreciate a build much more when you mined every block yourself.
+<p align="center">
+  <img src="https://github.com/wzcnb12331.png" width="150" height="150" alt="wangzic's GitHub avatar" />
+</p>
+
+<h1 align="center">Hi, I'm wangzic 👋</h1>
+
+<p align="center">16 years old · Based in China 🇨🇳 · Minecraft enthusiast ⛏️ · Always building something</p>
+
+---
+
+## About Me
+
+Hey there! I'm **wangzic**, a 16-year-old from China. I spend most of my free time inside
+**Minecraft**, and honestly, it stopped being "just a game" for me a long time ago. It is the
+place where I build, experiment, and occasionally watch a perfectly planned base turn into a
+very creative pile of dirt.
+
+I like the slow parts of the game the most: gathering materials, laying out a base, and
+deciding that the wall probably needs to move two blocks to the left. I enjoy survival worlds
+because every build there has a story behind it, and I enjoy creative mode because it lets me
+try ideas that would never survive a creeper.
+
+Outside of Minecraft I stream a bit, hang out with friends on Discord, and keep up with the
+communities I follow. I'm not a professional player and I'm not trying to be one — I just like
+sharing the good moments, the funny failures, and the builds I'm proud of. If you also like
+blocky worlds and long conversations about redstone, we will probably get along.
+
+---
+
+## A Little More About Me
+
+| | |
+| --- | --- |
+| 🎂 **Age** | 16 |
+| 📍 **Location** | China |
+| 🎮 **Favorite game** | [Minecraft](https://www.minecraft.net) |
+| ⛏️ **Favorite mode** | Survival, with creative builds on the side |
+| 💬 **Best way to reach me** | Discord — `wang_zicheng` |
+| 🕹️ **Also on** | Steam, Twitter/X, Twitch, Bluesky |
+
+---
+
+## What Minecraft Means to Me
+
+- **It is a sandbox, not a checklist.** I play for the freedom, not for the achievements.
+- **Building is the point.** A nice base is worth more to me than a full inventory of diamonds.
+- **Survival keeps it honest.** You appreciate a build much more when you mined every block yourself.
 - **The community is the best part.** Servers, friends, and random people who help you fix a farm at 1 a.m.
 - **There is always another project.** Every world ends with a list of things I still want to build.
 
@@ -54,7 +101,7 @@ blocky worlds and long conversations about redstone, we will probably get along.
 
 | Interest | Details |
 | --- | --- |
-| 🧱 Minecraft | My all-time favorite game — survival, creative builds, and servers |
+| 🧱 Minecraft | My all-time favorite game — survival, creative builds, and servers ([minecraft.net](https://www.minecraft.net)) |
 | 🎥 Streaming | Sharing gameplay and good moments with others |
 | 💬 Community | Chatting with people who love games as much as I do |
 | 🎧 Music while gaming | Something calm in the background while building |
