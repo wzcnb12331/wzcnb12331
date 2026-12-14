@@ -35,7 +35,7 @@ blocky worlds and long conversations about redstone, we will probably get along.
 | 📍 **Location** | China |
 | 🎮 **Favorite game** | [Minecraft](https://www.minecraft.net) |
 | ⛏️ **Favorite mode** | Survival, with creative builds on the side |
-| 💬 **Best way to reach me** | Discord — `wang_zicheng` |
+| 💬 **Best way to reach me** | Discord — `wang_zicheng` or email — [nn9088763@gmail.com](mailto:nn9088763@gmail.com) |
 | 🕹️ **Also on** | Steam, Twitter/X, Twitch, Bluesky |
 
 ---
@@ -72,8 +72,10 @@ blocky worlds and long conversations about redstone, we will probably get along.
 | 🟣 Twitch | [wamg_zicheng](https://twitch.tv/wamg_zicheng) |
 | 🦋 Bluesky | [wangzic.wangzic.fun](https://bsky.app/profile/wangzic.wangzic.fun) |
 | 💬 Discord | `wang_zicheng` |
+| 📧 Email | [nn9088763@gmail.com](mailto:nn9088763@gmail.com) |
 
-Feel free to add me on Steam or send a message on Discord — I'm always happy to meet people
+Feel free to add me on Steam, send a message on Discord, or email me at
+**[nn9088763@gmail.com](mailto:nn9088763@gmail.com)** — I'm always happy to meet people
 who play the same games. If you want to build something together, that is an easy yes.
 
 ---
@@ -92,7 +94,7 @@ who play the same games. If you want to build something together, that is an eas
 - Minecraft is not just a game to me — it's a place to create and explore.
 - I'm always open to new friends, teammates, and building partners.
 - My builds start with a plan and end somewhere completely different.
-- Best way to reach me: Discord — **wang_zicheng**
+- Best way to reach me: Discord — **wang_zicheng**, or email — **nn9088763@gmail.com**
 
 ---
 
