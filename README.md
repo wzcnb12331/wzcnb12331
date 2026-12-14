@@ -4,7 +4,7 @@
 
 <h1 align="center">Hi, I'm wangzic 👋</h1>
 
-<p align="center">16 years old · Based in China 🇨🇳 · Minecraft enthusiast ⛏️ · Always building something</p>
+<p align="center">16 years old · Based in China 🇨🇳 · Minecraft enthusiast ⛏️ · A wolf online 🐺</p>
 
 ---
 
@@ -20,6 +20,10 @@ deciding that the wall probably needs to move two blocks to the left. I enjoy su
 because every build there has a story behind it, and I enjoy creative mode because it lets me
 try ideas that would never survive a creeper.
 
+Online my persona is a **wolf 🐺** — that is the nickname and the face I use everywhere. A wolf
+is loyal, it runs with a pack, and it shows up when its friends need it, which is the vibe I try
+to keep. So if you see a wolf next to my name, that's me saying hi.
+
 Outside of Minecraft I stream a bit, hang out with friends on Discord, and keep up with the
 communities I follow. I'm not a professional player and I'm not trying to be one — I just like
 sharing the good moments, the funny failures, and the builds I'm proud of. If you also like
@@ -33,6 +37,8 @@ blocky worlds and long conversations about redstone, we will probably get along.
 | --- | --- |
 | 🎂 **Age** | 16 |
 | 📍 **Location** | China |
+| 🕐 **Timezone** | UTC+8 (China Standard Time) |
+| 🐺 **Online persona** | Wolf 🐺 |
 | 🎮 **Favorite game** | [Minecraft](https://www.minecraft.net) |
 | ⛏️ **Favorite mode** | Survival, with creative builds on the side |
 | 💬 **Best way to reach me** | Discord — `wang_zicheng` or email — [nn9088763@gmail.com](mailto:nn9088763@gmail.com) |
@@ -72,9 +78,11 @@ blocky worlds and long conversations about redstone, we will probably get along.
 | 🟣 Twitch | [wamg_zicheng](https://twitch.tv/wamg_zicheng) |
 | 🦋 Bluesky | [wangzic.wangzic.fun](https://bsky.app/profile/wangzic.wangzic.fun) |
 | 💬 Discord | `wang_zicheng` |
+| 💬 QQ | `1181782982` |
+| 👥 QQ Group | `1013894494` |
 | 📧 Email | [nn9088763@gmail.com](mailto:nn9088763@gmail.com) |
 
-Feel free to add me on Steam, send a message on Discord, or email me at
+Feel free to add me on Steam, send a message on Discord or QQ, or email me at
 **[nn9088763@gmail.com](mailto:nn9088763@gmail.com)** — I'm always happy to meet people
 who play the same games. If you want to build something together, that is an easy yes.
 
@@ -94,6 +102,7 @@ who play the same games. If you want to build something together, that is an eas
 - Minecraft is not just a game to me — it's a place to create and explore.
 - I'm always open to new friends, teammates, and building partners.
 - My builds start with a plan and end somewhere completely different.
+- Online I'm a wolf 🐺 — and my clock is always UTC+8.
 - Best way to reach me: Discord — **wang_zicheng**, or email — **nn9088763@gmail.com**
 
 ---
