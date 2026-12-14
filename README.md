@@ -1,14 +1,16 @@
-# Hi, I'm wangzic 👋
+<p align="center">
+  <img src="https://github.com/wzcnb12331.png" width="150" height="150" alt="wangzic's GitHub avatar" />
+</p>
 
-> 16 years old · Based in China 🇨🇳 · Minecraft enthusiast ⛏️
+<h1 align="center">Hi, I'm wangzic 👋</h1>
+
+<p align="center">16 years old · Based in China 🇨🇳 · Minecraft enthusiast ⛏️</p>
 
 ---
 
 ## About Me
 
-I'm **wangzic**, a 16-year-old from China. Most of my free time goes into
-**Minecraft** — building, exploring, and everything in between. I also stream
-and hang out on social platforms, so feel free to come say hi.
+I'm **wangzic**, a 16-year-old from China. Most of my free time goes into **Minecraft** — building, exploring, and everything in between. I also stream and hang out on social platforms, so feel free to come say hi.
 
 - 🎂 **Age:** 16
 - 📍 **Location:** China
@@ -31,8 +33,10 @@ and hang out on social platforms, so feel free to come say hi.
 
 | Platform | Handle |
 | --- | --- |
+| 🐙 GitHub | [wzcnb12331](https://github.com/wzcnb12331) |
 | 🐦 Twitter / X | [@wangzic1233](https://twitter.com/wangzic1233) |
 | 🟣 Twitch | [wamg_zicheng](https://twitch.tv/wamg_zicheng) |
+| 🦋 Bluesky | [wangzic.wangzic.fun](https://bsky.app/profile/wangzic.wangzic.fun) |
 | 💬 Discord | `wang_zicheng` |
 
 ---
