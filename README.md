@@ -32,6 +32,12 @@ to keep. So if you see a wolf next to my name, that's me saying hi.
    world I join, I show up as a wolf.
 3. **The wolf is my favorite animal.** Not a phase, not a random pick — it has been my favorite
    for as long as I can remember.
+4. **A wolf with glasses looks like a werewolf explorer.** That is my Minecraft skin: a wolf
+   wearing glasses, an explorer who is half wolf, half wanderer — a pretty accurate picture of me.
+5. **So I can howl in voice chat.** Sometimes, in the middle of a conversation, a wolf howl just
+   happens. It makes people laugh, breaks the ice, and honestly it is just fun.
+
+In Minecraft you will find me as **zhaoxiz** — if you see that name in a server, come say hi.
 
 Outside of Minecraft I stream a bit, hang out with friends on Discord, and keep up with the
 communities I follow. I'm not a professional player and I'm not trying to be one — I just like
@@ -82,6 +88,7 @@ blocky worlds and long conversations about redstone, we will probably get along.
 | Platform | Handle |
 | --- | --- |
 | 🐙 GitHub | [wzcnb12331](https://github.com/wzcnb12331) |
+| 🧱 Minecraft | `zhaoxiz` |
 | 🎮 Steam | **wamgzicheng165** — [profile](https://steamcommunity.com/profiles/76561199473775554) |
 | 🐦 Twitter / X | [@wangzic1233](https://twitter.com/wangzic1233) |
 | 🟣 Twitch | [wamg_zicheng](https://twitch.tv/wamg_zicheng) |
