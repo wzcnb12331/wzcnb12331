@@ -56,6 +56,7 @@ blocky worlds and long conversations about redstone, we will probably get along.
 | 🐺 **Online persona** | Wolf 🐺 |
 | 🎮 **Favorite game** | [Minecraft](https://www.minecraft.net) |
 | ⛏️ **Favorite mode** | Survival, with creative builds on the side |
+| 🎨 **Favorite colors** | Gray and purple — some wolves are gray, after all 🐺 |
 | 💬 **Best way to reach me** | Discord — `wang_zicheng` or email — [nn9088763@gmail.com](mailto:nn9088763@gmail.com) |
 | 🕹️ **Also on** | Steam, Twitter/X, Twitch, Bluesky |
 
@@ -119,6 +120,7 @@ who play the same games. If you want to build something together, that is an eas
 - I'm always open to new friends, teammates, and building partners.
 - My builds start with a plan and end somewhere completely different.
 - Online I'm a wolf 🐺 — and my clock is always UTC+8.
+- My favorite colors are **gray** (some wolves are that color) and **purple**.
 - Best way to reach me: Discord — **wang_zicheng**, or email — **nn9088763@gmail.com**
 
 ---
