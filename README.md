@@ -24,20 +24,14 @@ Online my persona is a **wolf 🐺** — that is the nickname and the face I use
 is loyal, it runs with a pack, and it shows up when its friends need it, which is the vibe I try
 to keep. So if you see a wolf next to my name, that's me saying hi.
 
-### Why a wolf? 🐺
+### Why is my persona a wolf? 🐺
 
-1. **Wolves just look awesome.** They are fast, sharp, and a little mysterious — exactly the
-   energy I want next to my name.
-2. **My Minecraft skin is a wolf.** My persona and my character are the same thing, so every
-   world I join, I show up as a wolf.
-3. **The wolf is my favorite animal.** Not a phase, not a random pick — it has been my favorite
-   for as long as I can remember.
-4. **A wolf with glasses looks like a werewolf explorer.** That is my Minecraft skin: a wolf
-   wearing glasses, an explorer who is half wolf, half wanderer — a pretty accurate picture of me.
-5. **So I can howl in voice chat.** Sometimes, in the middle of a conversation, a wolf howl just
-   happens. It makes people laugh, breaks the ice, and honestly it is just fun.
-6. **My favorite color is gray.** Some wolves are exactly that color, so gray just fits the
-   persona. 🐺
+1. **Wolves just look cool.** They look strong and impressive — exactly the kind of energy I want next to my name.
+2. **My Minecraft skin is a wolf.** My persona and my character are the same thing, so every world I join, I show up as a wolf.
+3. **The wolf is my favorite animal.** Not a phase, not a random pick — the wolf has always been my favorite animal.
+4. **A wolf with glasses looks like a wolf-man explorer.** That is my Minecraft skin: a wolf wearing glasses, like a little explorer. It is a pretty accurate picture of me.
+5. **So I can howl in voice chat.** Every now and then, in the middle of a conversation, a wolf howl just happens. It makes people laugh and breaks the ice.
+6. **My favorite color is gray.** Some wolves are exactly that color, so gray just fits the persona. 🐺
 
 In Minecraft you will find me as **zhaoxiz** — if you see that name in a server, come say hi.
 
