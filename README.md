@@ -3,11 +3,6 @@
 </p>
 
 <h1 align="center">Hi, I'm wangzic 👋</h1>
-<p align="center">
-  <img src="https://github.com/wzcnb12331.png" width="150" height="150" alt="wangzic's GitHub avatar" />
-</p>
-
-<h1 align="center">Hi, I'm wangzic 👋</h1>
 
 <p align="center">16 years old · Based in China 🇨🇳 · Minecraft enthusiast ⛏️ · Always building something</p>
 
