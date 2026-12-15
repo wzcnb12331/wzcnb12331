@@ -15,12 +15,12 @@ waking hours are spent running wild inside **Minecraft** — it stopped being "j
 a long time ago. It is my territory: the place where I dig, build, patrol my borders, and
 sometimes sit back and watch a perfectly planned base collapse into a very creative pile of
 dirt. When a creeper hisses somewhere behind me, my ears snap up and the fur on my neck stands
-up before I even turn around.
+on end before I even turn around.
 
 As a wolf, I like the slow parts of the game the most: sniffing out materials block by block,
 circling a base site three times before I settle down, and deciding that the wall probably
 needs to move two blocks to the left. Survival worlds smell the best to me — every build there
-has a story on it, and I enjoy creative mode because it lets me chase ideas that would never
+has a story to it, and I enjoy creative mode because it lets me chase ideas that would never
 survive a creeper.
 
 Online, my persona is a **wolf 🐺** — it is the name on my collar and the face I wear
@@ -31,8 +31,8 @@ hi — ears forward, tail wagging, one paw lifted off the ground.
 In Minecraft you will find me as **zhaoxiz** — catch my scent in a server, trot over, and say
 hi. I don't bite. I just sniff.
 
-Outside of Minecraft I let out a stream now and then — a good howl into the microphone — roam
-around with friends on Discord, and keep my nose to the ground in the communities I follow. I'm
+Outside of Minecraft I stream now and then — a good howl into the microphone — roam around
+with friends on Discord, and keep my nose to the ground in the communities I follow. I'm
 not a professional player and I'm not trying to be one; I just like sharing the good hunts, the
 funny stumbles, and the builds I'm proud of. If you also like blocky worlds and long
 conversations about redstone, my pack has room for you. Bring diamonds.
@@ -115,7 +115,7 @@ already wagging so hard the whole den shakes.
 ## Currently
 
 - 🌱 Digging out new dens and sharpening my redstone instincts one paw at a time
-- 🎥 Letting out a stream now and then and sharing the fun parts
+- 🎥 Streaming now and then and sharing the fun parts
 - 📚 Balancing school, games, and sleep (two out of three, usually — a wolf still needs a good nap in the sun)
 - 🤝 Sniffing around for friendly packmates to share worlds with
 
@@ -133,8 +133,4 @@ already wagging so hard the whole den shakes.
 
 ---
 
-<p align="center"><em>Thanks for stopping by — may your diamonds be many and your creepers few. See you in the overworld! ⛏️🐺</em></p>
-
-<p align="center">
-  <img src="banner.png" alt="wangzic banner" width="100%" />
-</p>
+<p align="center"><em>Thanks for stopping by — may your diamonds be many and your creepers few. See you in the overworld!
