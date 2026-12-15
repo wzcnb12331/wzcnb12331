@@ -1,4 +1,8 @@
 <p align="center">
+  <img src="banner.png" alt="wangzic banner" width="100%" />
+</p>
+
+<p align="center">
   <img src="https://github.com/wzcnb12331.png" width="150" height="150" alt="wangzic's GitHub avatar" />
 </p>
 
