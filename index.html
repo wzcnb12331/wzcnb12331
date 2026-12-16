@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>wangzic 🐺 — README</title>
+<meta name="description" content="Awooo — I'm wangzic, a 16-year-old Minecraft wolf from China." />
+<link rel="icon" href="https://github.com/wzcnb12331.png" />
+<style>
+  :root {
+    --bg: #0b0e12;
+    --surface: #121820;
+    --surface-2: #171f29;
+    --border: #25303c;
+    --text: #e8eef4;
+    --dim: #9aabbb;
+    --accent: #b9c8d6;
+    --accent-strong: #8fb7e0;
+    --accent-soft: rgba(143, 183, 224, 0.12);
+    --radius: 14px;
+    --maxw: 860px;
+    --mono: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, monospace;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.75;
+    background:
+      radial-gradient(900px 420px at 50% -10%, rgba(143, 183, 224, 0.14), transparent 65%),
+      radial-gradient(700px 380px at 90% 20%, rgba(185, 200, 214, 0.06), transparent 70%),
+      var(--bg);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent-strong); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  code {
+    font-family: var(--mono);
+    font-size: 0.88em;
+    background: var(--accent-soft);
+    color: var(--accent);
+    padding: 0.12em 0.42em;
+    border-radius: 6px;
+  }
+  .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 1.25rem; }
+
+  /* topbar */
+  .topbar {
+    position: sticky; top: 0; z-index: 20;
+    backdrop-filter: blur(14px);
+    background: rgba(11, 14, 18, 0.82);
+    border-bottom: 1px solid var(--border);
+  }
+  .topbar__inner { max-width: var(--maxw); margin: 0 auto; padding: .6rem 1.25rem; display: flex; align-items: center; gap: 1rem; }
+  .brand { display: inline-flex; align-items: center; gap: .55rem; color: var(--text); font-weight: 700; }
+  .brand:hover { text-decoration: none; }
+  .brand img { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--accent-strong); object-fit: cover; }
+  .nav { margin-left: auto; display: flex; gap: 1.1rem; font-size: .9rem; }
+  .nav a { color: var(--dim); }
+  .nav a:hover { color: var(--accent-strong); text-decoration: none; }
+
+  /* hero */
+  .hero { text-align: center; padding: 4.2rem 1.25rem 2.6rem; }
+  .hero__avatar {
+    width: 150px; height: 150px; border-radius: 50%; object-fit: cover;
+    border: 3px solid var(--accent-strong);
+    box-shadow: 0 0 0 9px var(--accent-soft), 0 22px 44px -26px rgba(0,0,0,.95);
+  }
+  .hero h1 { margin: 1.35rem 0 .35rem; font-size: clamp(1.85rem, 5vw, 2.6rem); letter-spacing: -.02em; line-height: 1.2; }
+  .hero p { margin: 0 auto; color: var(--dim); max-width: 52ch; }
+
+  /* sections */
+  section { padding: 2.3rem 0; border-top: 1px solid var(--border); }
+  h2 {
+    margin: 0 0 1.25rem;
+    font-size: 1.28rem;
+    letter-spacing: -.01em;
+    display: flex; align-items: baseline; gap: .55rem;
+  }
+  h2::before {
+    content: "##";
+    font-family: var(--mono);
+    font-size: .92rem;
+    color: var(--accent-strong);
+    opacity: .85;
+  }
+  p { margin: 0 0 1rem; color: var(--dim); }
+  p:last-child { margin-bottom: 0; }
+  strong { color: var(--text); }
+  em { color: var(--accent); }
+
+  /* ordered reasons */
+  ol.reasons { margin: 0; padding: 0 0 0 1.35rem; display: grid; gap: .7rem; }
+  ol.reasons li { color: var(--dim); padding-left: .25rem; }
+  ol.reasons li strong { color: var(--text); }
+  ol.reasons li::marker { color: var(--accent-strong); font-family: var(--mono); }
+
+  /* bullets */
+  ul.bullets { list-style: none; margin: 0; padding: 0; display: grid; gap: .55rem; }
+  ul.bullets li {
+    padding: .6rem .95rem;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+    color: var(--dim);
+    font-size: .95rem;
+  }
+  ul.bullets li strong { color: var(--text); }
+
+  /* table */
+  .table { border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; background: var(--surface); font-size: .95rem; }
+  .row, .head { display: grid; grid-template-columns: 230px 1fr; gap: 1rem; padding: .68rem 1rem; border-bottom: 1px solid var(--border); }
+  .row:last-child { border-bottom: none; }
+  .row:nth-child(odd) { background: var(--surface-2); }
+  .row > :first-child { color: var(--text); font-weight: 600; }
+  .row > :last-child { color: var(--dim); }
+
+  /* connect grid */
+  .links { display: grid; gap: .65rem; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); }
+  .link {
+    display: flex; align-items: center; gap: .8rem;
+    padding: .78rem .95rem;
+    border: 1px solid var(--border); border-radius: var(--radius);
+    background: var(--surface); color: var(--text);
+    transition: transform .16s ease, border-color .16s ease, background .2s ease;
+  }
+  a.link:hover { text-decoration: none; transform: translateY(-2px); border-color: var(--accent-strong); background: var(--surface-2); }
+  .link__icon { font-size: 1.15rem; line-height: 1; }
+  .link__body { display: flex; flex-direction: column; line-height: 1.35; min-width: 0; }
+  .link__name { font-weight: 600; font-size: .94rem; }
+  .link__handle { font-family: var(--mono); font-size: .78rem; color: var(--dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .link__arrow { margin-left: auto; color: var(--dim); font-size: .95rem; }
+  a.link:hover .link__arrow { color: var(--accent-strong); }
+  .copy {
+    margin-left: auto; font: inherit; font-size: .78rem; font-weight: 600;
+    padding: .28rem .7rem; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--bg); color: var(--dim);
+    cursor: pointer; transition: all .18s ease;
+  }
+  .copy:hover, .copy.is-done { border-color: var(--accent-strong); color: var(--accent-strong); }
+
+  .intro { color: var(--dim); margin-bottom: 1rem; }
+
+  /* footer + banner */
+  footer { text-align: center; padding: 2rem 0 2.6rem; border-top: 1px solid var(--border); }
+  footer p { margin: 0; color: var(--dim); font-size: .92rem; }
+  .banner { padding: 1rem 0 3rem; }
+  .banner img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 1px solid var(--border); }
+  .banner img.is-broken { display: none; }
+
+  /* toast */
+  .toast {
+    position: fixed; left: 50%; bottom: 2rem;
+    transform: translate(-50%, 140%);
+    background: var(--accent-strong); color: #0b1622;
+    font-size: .86rem; font-weight: 700;
+    padding: .55rem 1rem; border-radius: 999px;
+    box-shadow: 0 14px 30px -14px rgba(143,183,224,.8);
+    opacity: 0; pointer-events: none;
+    transition: transform .3s cubic-bezier(.2,.9,.3,1.2), opacity .25s ease;
+    z-index: 40;
+  }
+  .toast.is-visible { transform: translate(-50%, 0); opacity: 1; }
+
+  /* reveal */
+  .reveal { opacity: 0; transform: translateY(14px); transition: opacity .55s ease, transform .55s ease; }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  @media (max-width: 640px) {
+    .nav { display: none; }
+    .row, .head { grid-template-columns: 1fr; gap: .15rem; }
+    .hero { padding-top: 2.8rem; }
+    .hero__avatar { width: 118px; height: 118px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar__inner">
+    <a class="brand" href="#top">
+      <img src="https://github.com/wzcnb12331.png" alt="wangzic avatar" />
+      <span>wangzic</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#wolf">Wolf</a>
+      <a href="#minecraft">Minecraft</a>
+      <a href="#connect">Connect</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top" class="wrap">
+
+  <div class="hero">
+    <img class="hero__avatar" src="https://github.com/wzcnb12331.png" width="150" height="150" alt="wangzic's GitHub avatar" />
+    <h1>Awooo — I'm wangzic 🐺</h1>
+    <p>16 winters old · My den is in China 🇨🇳 · Minecraft wolf ⛏️ · I howl at the moon 🐺</p>
+  </div>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="reveal">
+      <p>Awooo! <em>*tail thump*</em> I'm <strong>wangzic</strong>, a 16-year-old wolf whose den is in China. Most of my waking hours are spent running wild inside <strong>Minecraft</strong> — it stopped being "just a game" for me a long time ago. It is my territory: the place where I dig, build, patrol my borders, and sometimes sit back and watch a perfectly planned base collapse into a very creative pile of dirt. When a creeper hisses somewhere behind me, my ears snap up and the fur on my neck stands on end before I even turn around.</p>
+      <p>As a wolf, I like the slow parts of the game the most: sniffing out materials block by block, circling a base site three times before I settle down, and deciding that the wall probably needs to move two blocks to the left. Survival worlds smell the best to me — every build there has a story to it, and I enjoy creative mode because it lets me chase ideas that would never survive a creeper.</p>
+      <p>Online, my persona is a <strong>wolf 🐺</strong> — it is the name on my collar and the face I wear everywhere. A wolf is loyal, it runs with a pack, and it comes running when its packmates howl, which is the vibe I try to keep. So if you see a wolf next to my name, that's me saying hi — ears forward, tail wagging, one paw lifted off the ground.</p>
+      <p>In Minecraft you will find me as <strong>zhaoxiz</strong> — catch my scent in a server, trot over, and say hi. I don't bite. I just sniff.</p>
+      <p>Outside of Minecraft I stream now and then — a good howl into the microphone — roam around with friends on Discord, and keep my nose to the ground in the communities I follow. I'm not a professional player and I'm not trying to be one; I just like sharing the good hunts, the funny stumbles, and the builds I'm proud of. If you also like blocky worlds and long conversations about redstone, my pack has room for you. Bring diamonds.</p>
+    </div>
+  </section>
+
+  <section id="wolf">
+    <h2>Why is my persona a wolf? 🐺</h2>
+    <ol class="reasons reveal">
+      <li><strong>Wolves just look cool.</strong> Strong, sharp, impressive — ears up, eyes forward, fur catching the moonlight. That is exactly the kind of energy I want next to my name.</li>
+      <li><strong>My Minecraft skin is a wolf.</strong> My skin and I match, paw for paw — so every world I join, a wolf joins it with me.</li>
+      <li><strong>The wolf is my favorite animal.</strong> Not a phase, not a random pick — the wolf has always been my favorite animal. Yes, a wolf is allowed to pick its own kind. Nobody argues with a wolf.</li>
+      <li><strong>A wolf with glasses looks like a wolf-man explorer.</strong> That is my Minecraft skin: a wolf wearing glasses, a little explorer with his nose in new territory. It is a pretty accurate picture of me.</li>
+      <li><strong>So I can howl in voice chat.</strong> Every now and then, right in the middle of a conversation, a howl climbs up out of my chest and escapes: <em>Awooo!</em> It makes the pack laugh and breaks the ice. If you hear it, howl back.</li>
+      <li><strong>My favorite color is gray.</strong> Some wolves are exactly that color — my coat is gray, the moonlit forest is gray, the fog on the hunt is gray. Gray just fits the persona. 🐺</li>
+    </ol>
+  </section>
+
+  <section id="facts">
+    <h2>A Little More About Me</h2>
+    <div class="table reveal">
+      <div class="row"><span>🎂 <strong>Age</strong></span><span>16</span></div>
+      <div class="row"><span>📍 <strong>Location</strong></span><span>China</span></div>
+      <div class="row"><span>🕐 <strong>Timezone</strong></span><span>UTC+8 — I howl on China Standard Time</span></div>
+      <div class="row"><span>🐺 <strong>Online persona</strong></span><span>Wolf 🐺</span></div>
+      <div class="row"><span>🎮 <strong>Favorite game</strong></span><span><a href="https://www.minecraft.net" target="_blank" rel="noopener">Minecraft</a></span></div>
+      <div class="row"><span>⛏️ <strong>Favorite mode</strong></span><span>Survival, with creative builds on the side</span></div>
+      <div class="row"><span>🎨 <strong>Favorite color</strong></span><span>Gray — some wolves are gray, after all 🐺</span></div>
+      <div class="row"><span>💬 <strong>Best way to reach me</strong></span><span>Discord — <code>wang_zicheng</code> or email — <a href="mailto:nn9088763@gmail.com">nn9088763@gmail.com</a></span></div>
+      <div class="row"><span>🕹️ <strong>Also on</strong></span><span>Steam, Twitter/X, Twitch, Bluesky</span></div>
+    </div>
+  </section>
+
+  <section id="minecraft">
+    <h2>What Minecraft Means to Me</h2>
+    <ul class="bullets reveal">
+      <li><strong>It is a sandbox, not a checklist.</strong> I play to roam and hunt, not to collect medals — a wolf does not need a trophy to enjoy the forest.</li>
+      <li><strong>Building is the point.</strong> A nice base is worth more to me than a full inventory of diamonds — it is my den, and I want my den to look good. I circle it three times before I lie down.</li>
+      <li><strong>Survival keeps it honest.</strong> You appreciate a build much more when you dug every block with your own paws. Everything tastes better when you earned it.</li>
+      <li><strong>The pack is the best part.</strong> Servers, friends, and random players who help you fix a farm at 1 a.m. — that is what a howl in the dark is for.</li>
+      <li><strong>There is always another project.</strong> Every world ends with a scent trail of things I still want to dig up, chew on, and claim as mine.</li>
+    </ul>
+  </section>
+
+  <section id="interests">
+    <h2>Interests</h2>
+    <div class="table reveal">
+      <div class="row"><span>🧱 Minecraft</span><span>My all-time favorite hunting ground — survival, creative builds, and servers (<a href="https://www.minecraft.net" target="_blank" rel="noopener">minecraft.net</a>)</span></div>
+      <div class="row"><span>🎥 Streaming</span><span>Sharing the good hunts and funny stumbles with the pack</span></div>
+      <div class="row"><span>💬 Community</span><span>Running with people who love games as much as I do</span></div>
+      <div class="row"><span>🎧 Music while gaming</span><span>Something calm in the background while I dig — soft howl-along tunes</span></div>
+      <div class="row"><span>🛠️ Learning by doing</span><span>Picking things up by sniffing around and trying them, instead of reading about them</span></div>
+    </div>
+  </section>
+
+  <section id="connect">
+    <h2>Connect With Me</h2>
+    <p class="intro reveal">My den is always open. Follow my scent trail and find me on any of these:</p>
+    <div class="links reveal">
+      <a class="link" href="https://github.com/wzcnb12331" target="_blank" rel="noopener">
+        <span class="link__icon">🐙</span>
+        <span class="link__body"><span class="link__name">GitHub</span><span class="link__handle">wzcnb12331</span></span>
+        <span class="link__arrow">↗</span>
+      </a>
+      <a class="link" href="https://www.minecraft.net" target="_blank" rel="noopener">
+        <span class="link__icon">🧱</span>
+        <span class="link__body"><span class="link__name">Minecraft</span><span class="link__handle">zhaoxiz</span></span>
+        <span class="link__arrow">↗</span>
+      </a>
+      <a class="link" href="https://steamcommunity.com/profiles/76561199473775554" target="_blank" rel="noopener">
+        <span class="link__icon">🎮</span>
+        <span class="link__body"><span class="link__name">Steam</span><span class="link__handle">wamgzicheng165</span></span>
+        <span class="link__arrow">↗</span>
+      </a>
+      <a class="link" href="https://twitter.com/wangzic1233" target="_blank" rel="noopener">
+        <span class="link__icon">🐦</span>
+        <span class="link__body"><span class="link__name">Twitter / X</span><span class="link__handle">@wangzic1233</span></span>
+        <span class="link__arrow">↗</span>
+      </a>
+      <a class="link" href="https://twitch.tv/wamg_zicheng" target="_blank" rel="noopener">
+        <span class="link__icon">🟣</span>
+        <span class="link__body"><span class="link__name">Twitch</span><span class="link__handle">wamg_zicheng</span></span>
+        <span class="link__arrow">↗</span>
+      </a>
+      <a class="link" href="https://bsky.app/profile/wangzic.wangzic.fun" target="_blank" rel="noopener">
+        <span class="link__icon">🦋</span>
+        <span class="link__body"><span class="link__name">Bluesky</span><span class="link__handle">wangzic.wangzic.fun</span></span>
+        <span class="link__arrow">↗</span>
+      </a>
+      <div class="link">
+        <span class="link__icon">💬</span>
+        <span class="link__body"><span class="link__name">Discord</span><span class="link__handle">wang_zicheng</span></span>
+        <button class="copy" type="button" data-copy="wang_zicheng">Copy</button>
+      </div>
+      <div class="link">
+        <span class="link__icon">💬</span>
+        <span class="link__body"><span class="link__name">QQ</span><span class="link__handle">1181782982</span></span>
+        <button class="copy" type="button" data-copy="1181782982">Copy</button>
+      </div>
+      <div class="link">
+        <span class="link__icon">👥</span>
+        <span class="link__body"><span class="link__name">QQ Group</span><span class="link__handle">1013894494</span></span>
+        <button class="copy" type="button" data-copy="1013894494">Copy</button>
+      </div>
+      <a class="link" href="mailto:nn9088763@gmail.com">
+        <span class="link__icon">📧</span>
+        <span class="link__body"><span class="link__name">Email</span><span class="link__handle">nn9088763@gmail.com</span></span>
+        <span class="link__arrow">↗</span>
+      </a>
+    </div>
+    <p class="reveal" style="margin-top:1.15rem">Feel free to add me on Steam, send a howl on Discord or QQ, or email me at <a href="mailto:nn9088763@gmail.com">nn9088763@gmail.com</a> — I'm always happy to meet people who play the same games. If you want to build something together, that is an easy yes. My tail is already wagging so hard the whole den shakes.</p>
+  </section>
+
+  <section id="currently">
+    <h2>Currently</h2>
+    <ul class="bullets reveal">
+      <li>🌱 Digging out new dens and sharpening my redstone instincts one paw at a time</li>
+      <li>🎥 Streaming now and then and sharing the fun parts</li>
+      <li>📚 Balancing school, games, and sleep (two out of three, usually — a wolf still needs a good nap in the sun)</li>
+      <li>🤝 Sniffing around for friendly packmates to share worlds with</li>
+    </ul>
+  </section>
+
+  <section id="funfacts">
+    <h2>Fun Facts</h2>
+    <ul class="bullets reveal">
+      <li>Minecraft is not just a game to me — it's my territory, a place to create, explore, and claim.</li>
+      <li>A lone wolf is fine, but a pack is better — I'm always open to new friends, teammates, and building partners.</li>
+      <li>My builds start with a plan and end somewhere completely different — I follow my nose.</li>
+      <li>Online I'm a wolf 🐺 — and my clock is always UTC+8.</li>
+      <li>My favorite color is <strong>gray</strong> — some wolves are that color.</li>
+      <li>Best way to reach me: Discord — <strong>wang_zicheng</strong>, or email — <strong>nn9088763@gmail.com</strong></li>
+      <li>If you hear a howl in voice chat, that's probably me. Howl back! Awoo! 🐺</li>
+    </ul>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><em>Thanks for stopping by — may your diamonds be many and your creepers few. See you in the overworld! ⛏️🐺</em></p>
+  </div>
+  <div class="wrap banner">
+    <img src="banner.png" alt="wangzic banner" onerror="this.classList.add('is-broken')" />
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite">Copied ✨</div>
+
+<script>
+  (function () {
+    "use strict";
+
+    /* copy buttons */
+    var toast = document.getElementById("toast");
+    var timer = null;
+    function showToast(msg) {
+      if (!toast) return;
+      toast.textContent = msg;
+      toast.classList.add("is-visible");
+      clearTimeout(timer);
+      timer = setTimeout(function () { toast.classList.remove("is-visible"); }, 1800);
+    }
+    function copyText(text) {
+      if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(text);
+      return new Promise(function (resolve, reject) {
+        var ta = document.createElement("textarea");
+        ta.value = text; ta.setAttribute("readonly", "");
+        ta.style.position = "fixed"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy") ? resolve() : reject(new Error("copy failed")); }
+        catch (e) { reject(e); }
+        finally { document.body.removeChild(ta); }
+      });
+    }
+    Array.prototype.forEach.call(document.querySelectorAll("[data-copy]"), function (btn) {
+      btn.addEventListener("click", function () {
+        var v = btn.getAttribute("data-copy") || "";
+        copyText(v).then(function () {
+          showToast("Copied " + v + " ✨");
+          var old = btn.textContent;
+          btn.textContent = "Copied"; btn.classList.add("is-done");
+          setTimeout(function () { btn.textContent = old; btn.classList.remove("is-done"); }, 1500);
+        }, function () { showToast("Press Ctrl+C to copy: " + v); });
+      });
+    });
+
+    /* scroll reveal */
+    var items = document.querySelectorAll(".reveal");
+    if ("IntersectionObserver" in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          en.target.classList.add("is-visible");
+          io.unobserve(en.target);
+        });
+      }, { threshold: 0.08, rootMargin: "0px 0px -30px 0px" });
+      Array.prototype.forEach.call(items, function (el) { io.observe(el); });
+    } else {
+      Array.prototype.forEach.call(items, function (el) { el.classList.add("is-visible"); });
+    }
+  })();
+</script>
+</body>
+</html>
